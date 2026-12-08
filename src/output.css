@@ -841,9 +841,6 @@
   .text-teal-200 {
     color: var(--color-teal-200);
   }
-  .text-teal-400 {
-    color: var(--color-teal-400);
-  }
   .text-teal-600 {
     color: var(--color-teal-600);
   }
@@ -925,9 +922,6 @@
     }
     .hover\:text-teal-600:hover {
       color: var(--color-teal-600);
-    }
-    .hover\:text-teal-700:hover {
-      color: var(--color-teal-700);
     }
     .hover\:text-white:hover {
       color: var(--color-white);
